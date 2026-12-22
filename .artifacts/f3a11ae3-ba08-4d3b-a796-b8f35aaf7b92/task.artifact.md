@@ -1,0 +1,7 @@
+- `[ ]` Step 1: Add Room and KSP dependencies to build files (`libs.versions.toml`, root build.gradle.kts, app/build.gradle.kts)
+- `[ ]` Step 2: Create Room Entity, DAO, and Database (in `noBackupFilesDir`)
+- `[ ]` Step 3: Create unit tests for saving, reading, and deleting history records
+- `[ ]` Step 4: Create PdfExporter domain logic for multi-page PDF generation
+- `[ ]` Step 5: Create SecurityHistoryViewModel and SecurityHistoryScreen UI
+- `[ ]` Step 6: Add "Save Scan" button to RiskEngineScreen and wire navigation in MainActivity and DashboardScreen
+- `[ ]` Step 7: Run tests and verify build on device
